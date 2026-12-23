@@ -33,7 +33,7 @@ qualifications:
   - Strong attention to detail, organizational skills, and problem-solving abilities
   - Ability to work within a collaborative, multidisciplinary team
   - Architectural registration in Pennsylvania and/or LEED accreditation are a plus, but not required
-apply_url: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0558471b-f007-4ae9-b382-7a759ecfe7a4&ccId=9200228181608_2&jobId=668365&lang=en_US
+apply_url: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0558471b-f007-4ae9-b382-7a759ecfe7a4&ccId=9200228181608_2&jobId=687528&lang=en_US
 apply_email: info@warehausae.com
 seo_title: Job Posting - Architectural Designer at Warehaus
 seo_description: Join our team as an Architectural Designer working on diverse commercial, industrial, and renovation projects in York, PA.
