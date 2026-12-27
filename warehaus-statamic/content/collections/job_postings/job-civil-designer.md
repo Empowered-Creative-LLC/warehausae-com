@@ -30,7 +30,7 @@ qualifications:
   - Strong attention to detail and communication skills
   - Ability to work within a collaborative, multidisciplinary team
   - Experience level will determine placement as Civil Designer or Senior Civil Designer
-apply_url: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0558471b-f007-4ae9-b382-7a759ecfe7a4&ccId=9200228181608_2&jobId=584020&lang=en_US
+apply_url: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0558471b-f007-4ae9-b382-7a759ecfe7a4&ccId=9200228181608_2&jobId=687529&lang=en_US
 apply_email: info@warehausae.com
 seo_title: Job Posting - Civil Designer at Warehaus
 seo_description: Join our team as a Civil Designer and work on exciting land development projects in York, Pennsylvania.
